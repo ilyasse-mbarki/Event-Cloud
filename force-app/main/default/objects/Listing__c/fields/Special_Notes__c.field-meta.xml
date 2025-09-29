@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Special_Notes__c</fullName>
+    <externalId>false</externalId>
+    <label>Special Notes</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Sea view</fullName>
+                <default>false</default>
+                <label>Sea view</label>
+            </value>
+            <value>
+                <fullName>Furnished</fullName>
+                <default>false</default>
+                <label>Furnished</label>
+            </value>
+            <value>
+                <fullName>Near metro station</fullName>
+                <default>false</default>
+                <label>Near metro station</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>
